@@ -1,4 +1,4 @@
-# Emergence Machine — Project Handoff
+# Emergence Machine
 
 ## Overview
 
